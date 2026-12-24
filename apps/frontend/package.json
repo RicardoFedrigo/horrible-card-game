@@ -21,7 +21,7 @@
     "@mui/icons-material": "^7.3.7",
     "@mui/material": "^7.3.7",
     "@tanstack/react-router": "^1.159.5",
-    "axios": "^1.13.5",
+    "axios": "^1.22.0",
     "i18next": "^26.4.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
